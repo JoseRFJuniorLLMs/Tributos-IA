@@ -1,6 +1,14 @@
 # Visão geral — Tributos-IA
 
-**Status:** documentação inicial — sem código, sem implantação, sem alegação de validação com a Prefeitura.
+**Status:** área existente do SIAFIC-IA, rota `/gestor/receitas` no painel único. Este repositório guarda só a documentação pública; o código fica no repositório do SIAFIC-IA. Sem alegação de contratação ou validação formal com a Prefeitura.
+
+## Estado atual (01/01/2027)
+
+- **Onde vive:** área existente do SIAFIC-IA — arrecadação municipal. Abre pelo painel único, na rota `/gestor/receitas`.
+- **Pilha de verdade:** FastAPI, PostgreSQL (banco `prefeitura`, um esquema por sistema, com usuário próprio que só grava no seu) e React com o visual do EscolaIA, BRASMASTER no rodapé.
+- **O que já funciona:** a área existe no SIAFIC-IA e é ampliada a partir do que já está lá, sem refazer. A lista de módulos desta documentação é o escopo de referência — nem tudo está necessariamente implantado.
+- **O que ainda é plano:** conferir regras e fluxos com a secretaria responsável e ligar as integrações oficiais.
+- **Demonstração:** pelo painel único da plataforma, com dados fictícios (acesso interno; nenhum endereço público é publicado neste repositório).
 
 ## Objetivo
 
