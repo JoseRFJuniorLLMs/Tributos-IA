@@ -2,9 +2,17 @@
 
 Sistema da **Prefeitura Digital de Eirunepé** (catálogo de sistemas municipais).
 
-**Status:** documentação inicial — sem código, sem implantação, sem alegação de validação com a Prefeitura.
+**Status:** área existente do SIAFIC-IA, rota `/gestor/receitas` no painel único. Este repositório guarda só a documentação pública; o código fica no repositório do SIAFIC-IA. Sem alegação de contratação ou validação formal com a Prefeitura.
 
-> **Implementação futura por outra IA após validação de escopo.** Este repositório nasce documental: especificação conceitual e funcional para orientar a implementação posterior. Não contém código de produção.
+## Estado atual (01/01/2027)
+
+- **Onde vive:** área existente do SIAFIC-IA — arrecadação municipal. Abre pelo painel único, na rota `/gestor/receitas`.
+- **Pilha de verdade:** FastAPI, PostgreSQL (banco `prefeitura`, um esquema por sistema, com usuário próprio que só grava no seu) e React com o visual do EscolaIA, BRASMASTER no rodapé.
+- **O que já funciona:** a área existe no SIAFIC-IA e é ampliada a partir do que já está lá, sem refazer. A lista de módulos desta documentação é o escopo de referência — nem tudo está necessariamente implantado.
+- **O que ainda é plano:** conferir regras e fluxos com a secretaria responsável e ligar as integrações oficiais.
+- **Demonstração:** pelo painel único da plataforma, com dados fictícios (acesso interno; nenhum endereço público é publicado neste repositório).
+
+> **O sistema já existe:** área existente do SIAFIC-IA, rota `/gestor/receitas` no painel único. Este repositório é a documentação pública dele; o código não é copiado para cá.
 
 ## Objetivo
 
@@ -52,7 +60,7 @@ a definir na validação de escopo (candidatos: tempo de atendimento, pendência
 - **IA responsável:** IA como apoio à classificação, busca, extração e elaboração de minutas; decisões administrativas permanecem sob responsabilidade de agentes públicos.
 - **Acessibilidade:** interfaces responsivas, linguagem clara e compatibilidade com tecnologias assistivas.
 
-## Dependências e decisões antes de implementar
+## Dependências e decisões antes de implantar oficialmente
 
 - Levantar sistemas já utilizados pela Prefeitura e contratos vigentes.
 - Confirmar competências, fluxos, legislação municipal e responsáveis por cada processo.
@@ -75,7 +83,7 @@ a definir na validação de escopo (candidatos: tempo de atendimento, pendência
 
 ## Limites
 
-Proposta conceitual. Não afirma que o sistema já existe, que foi contratado ou que atende a requisitos legais específicos de Eirunepé. Regras de negócio, legislação, integrações, custos e cronogramas dependem de levantamento e validação formal. Não substitui estudo técnico preliminar, termo de referência, análise jurídica, avaliação de impacto à proteção de dados ou processo de contratação pública.
+A documentação descreve um sistema/área existente na plataforma BRASMASTER. Não afirma contratação, implantação oficial na Prefeitura nem atendimento a requisitos legais específicos de Eirunepé. Regras de negócio, legislação, integrações, custos e cronogramas dependem de levantamento e validação formal. Não substitui estudo técnico preliminar, termo de referência, análise jurídica, avaliação de impacto à proteção de dados ou processo de contratação pública.
 
 ---
 
