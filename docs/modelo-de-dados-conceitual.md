@@ -1,6 +1,6 @@
 # Modelo de dados conceitual — Tributos-IA
 
-**Status:** documentação inicial — sem código, sem implantação, sem alegação de validação com a Prefeitura. Modelo conceitual inicial, sem esquema físico.
+**Status:** área existente do SIAFIC-IA, rota `/gestor/receitas` no painel único. Este repositório guarda só a documentação pública; o código fica no repositório do SIAFIC-IA. Sem alegação de contratação ou validação formal com a Prefeitura. Modelo conceitual inicial, sem esquema físico.
 
 ## Entidades candidatas (a validar)
 
