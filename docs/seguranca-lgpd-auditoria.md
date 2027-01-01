@@ -1,6 +1,6 @@
 # Segurança, LGPD e auditoria — Tributos-IA
 
-**Status:** documentação inicial — sem código, sem implantação, sem alegação de validação com a Prefeitura.
+**Status:** área existente do SIAFIC-IA, rota `/gestor/receitas` no painel único. Este repositório guarda só a documentação pública; o código fica no repositório do SIAFIC-IA. Sem alegação de contratação ou validação formal com a Prefeitura.
 
 - Autenticação forte, autorização por perfil e menor privilégio.
 - Matriz de dados pessoais: finalidade, base legal, minimização, retenção e descarte.

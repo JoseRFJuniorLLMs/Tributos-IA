@@ -1,6 +1,8 @@
-# Arquitetura proposta — Tributos-IA
+# Arquitetura atual e proposta — Tributos-IA
 
-**Status:** documentação inicial — sem código, sem implantação, sem alegação de validação com a Prefeitura. Referência inicial; definir após levantamento técnico e institucional.
+**Status:** área existente do SIAFIC-IA, rota `/gestor/receitas` no painel único. Este repositório guarda só a documentação pública; o código fica no repositório do SIAFIC-IA. Sem alegação de contratação ou validação formal com a Prefeitura.
+
+**Pilha de verdade:** FastAPI, PostgreSQL (banco `prefeitura`, um esquema por sistema) e React com o visual do EscolaIA. Abre pelo painel único; a entrada única liga a conta da prefeitura aos sistemas sem trocar as contas, papéis e segundo fator de cada um.
 
 1. **Identidade e acesso:** autenticação, perfis, permissões e trilha de acesso.
 2. **Integração:** API Gateway, APIs versionadas e mensageria quando necessária.

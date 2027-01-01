@@ -1,15 +1,15 @@
 # Roadmap — Tributos-IA
 
-**Status:** documentação inicial — sem código, sem implantação, sem alegação de validação com a Prefeitura.
+**Status:** área existente do SIAFIC-IA, rota `/gestor/receitas` no painel único. Este repositório guarda só a documentação pública; o código fica no repositório do SIAFIC-IA. Sem alegação de contratação ou validação formal com a Prefeitura.
 
 1. **Validação de escopo** com a Administração: competências, fluxos, legislação municipal, responsáveis.
 2. **Levantamento** de sistemas e contratos vigentes; integrações oficiais disponíveis.
 3. **Especificação detalhada:** requisitos, modelo de dados, matriz LGPD, perfis de acesso.
-4. **Implementação futura por outra IA após validação de escopo** e aprovação explícita.
+4. **Evolução do que já existe** na plataforma, sem refazer; ampliação de módulos após validação de escopo e aprovação explícita.
 5. **Piloto, capacitação e implantação** assistida, com critérios de aceite definidos.
 6. **Operação:** suporte, continuidade, recuperação e evolução.
 
-## Dependências e decisões antes de implementar
+## Dependências e decisões antes de implantar oficialmente
 
 - Levantar sistemas já utilizados pela Prefeitura e contratos vigentes.
 - Confirmar competências, fluxos, legislação municipal e responsáveis por cada processo.
